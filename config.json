@@ -5,14 +5,14 @@
   "admob_app_id": "ca-app-pub-3289974964220873~7240952966",
   "min_version_code": 17,
   "cache_ttl_seconds": 3600,
-  "revision": 4,
+  "revision": 5,
   "ads": {
-    "enabled": false,
-    "banner": {"enabled": false, "unit_id": "ca-app-pub-3289974964220873/2140669522"},
-    "app_open": {"enabled": false, "unit_id": "ca-app-pub-3289974964220873/9847769159", "min_interval_seconds": 600, "show_every_n_opportunities": 1},
-    "interstitial": {"enabled": false, "unit_id": "ca-app-pub-3289974964220873/6755799432", "min_interval_seconds": 60, "show_every_n_opportunities": 2},
+    "enabled": true,
+    "banner": {"enabled": true, "unit_id": "ca-app-pub-3289974964220873/2140669522"},
+    "app_open": {"enabled": true, "unit_id": "ca-app-pub-3289974964220873/9847769159", "min_interval_seconds": 600, "show_every_n_opportunities": 1},
+    "interstitial": {"enabled": true, "unit_id": "ca-app-pub-3289974964220873/6755799432", "min_interval_seconds": 60, "show_every_n_opportunities": 2},
     "splash_interstitial": {"enabled": false, "unit_id": "ca-app-pub-3289974964220873/7434995283", "min_interval_seconds": 600, "show_every_n_opportunities": 1},
-    "native": {"enabled": false, "unit_ids": ["ca-app-pub-3289974964220873/2106646986", "ca-app-pub-3289974964220873/5355087855", "ca-app-pub-3289974964220873/4808831948", "ca-app-pub-3289974964220873/9793565312"]}
+    "native": {"enabled": true, "unit_ids": ["ca-app-pub-3289974964220873/2106646986", "ca-app-pub-3289974964220873/5355087855", "ca-app-pub-3289974964220873/4808831948", "ca-app-pub-3289974964220873/9793565312"]}
   },
   "links": {"store": "https://apps.samsung.com/appquery/appDetail.as?appId=apps.channelsapp.rateweather.samsungapps.com"}
 }

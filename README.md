@@ -4,8 +4,10 @@ Package: `apps.channelsapp.rateweather.samsungapps.com`.
 Integration build: **1.3.1 / version code 17**. Version 1.3.0 / code 16 does not
 read this endpoint. Building code 17 does not mean it has been published.
 
-Revision 4 keeps the global switch and every placement **OFF**. Do not enable
-serving until this exact update is live and the owner explicitly authorizes it.
+Revision 5 enables Banner, Native, Interstitial and warm-return App Open using
+this app's production units. The owner explicitly requested pre-upload activation
+on 2026-11-28. This does not establish that code 17 is approved or live. Code 16
+does not consume this file. Revision 4 was the all-OFF release-validation baseline.
 
 Supported controls: banner, four native placements, interstitial and warm-return
 App Open. Unit IDs must belong to this publisher. The manifest AdMob application
